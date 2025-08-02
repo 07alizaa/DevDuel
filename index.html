@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevDuel</title>
+  <link rel="stylesheet" href="style/styles.css" />
+  <script type="module" src="js/main.js" defer></script>
+</head>
+<body>
+  <div id="main-container">
+    
+    <!-- Header -->
+    <header class="game-header">
+      <h1>👨‍💻 Welcome to DevDuel</h1>
+      <p class="subtitle">DevDuel is a competitive platform where developers duel in skills.</p>
+    </header>
+
+    <!-- Game Controls -->
+    <section id="game-info">
+      <div class="game-controls">
+        <button id="start-duel">🎮 Start a Duel</button>
+        <button id="quick-rematch" class="hidden">🔄 Quick Rematch</button>
+      </div>
+    </section>
+
+    <!-- Card Display Area -->
+    <section id="card-container" class="card-area">
+      <!-- JS will dynamically insert player cards here -->
+    </section>
+
+    <!-- Duel Action -->
+    <section class="action-controls">
+      <button id="duelBtn" disabled>🔥 Duel Now</button>
+      <button id="share-result" class="hidden">📋 Share Result</button>
+    </section>
+
+    <!-- Duel Result -->
+    <section id="result" class="result-area">
+      <!-- JS will show duel result here -->
+    </section>
+
+    <!-- Game History Panel -->
+    <section id="game-history" class="history-panel">
+      <h3>🏆 Recent Duels</h3>
+      <div id="history-list" class="history-list">
+        <p class="no-history">No duels played yet. Start your first duel!</p>
+      </div>
+    </section>
+
+  </div>
+</body>
+</html>
